@@ -1,0 +1,25 @@
+# LiveKit Voice Interruption Handler - Dependencies
+# Python 3.9+ required
+
+# Core LiveKit dependencies
+livekit>=0.11.0
+livekit-agents>=0.8.0
+livekit-plugins-silero>=0.6.0
+
+# Google/Gemini support (alternative to OpenAI)
+livekit-plugins-google>=0.6.0
+google-generativeai>=0.3.0
+
+# OpenAI support (optional - if you get OpenAI key later)
+# livekit-plugins-openai>=0.6.0
+
+# Async and utilities
+aiohttp>=3.9.0
+python-dotenv>=1.0.0
+
+# Logging and monitoring
+colorlog>=6.8.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
